@@ -1,0 +1,112 @@
+SMIFP - Random Forest
+Accuracy: 0.864
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.86      0.87      0.86       283
+           1       0.87      0.86      0.86       283
+
+    accuracy                           0.86       566
+   macro avg       0.86      0.86      0.86       566
+weighted avg       0.86      0.86      0.86       566
+
+
+📊 SMIFP - SVM
+Accuracy: 0.8021
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.78      0.83      0.81       283
+           1       0.82      0.77      0.80       283
+
+    accuracy                           0.80       566
+   macro avg       0.80      0.80      0.80       566
+weighted avg       0.80      0.80      0.80       566
+
+/home/chandana/IBD/ifsc/endsem_project/PaDEL-Descriptor/necessary stuffs/my_env/lib/python3.12/site-packages/xgboost/training.py:183: UserWarning: [18:42:44] WARNING: /workspace/src/learner.cc:738: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+
+📊 SMIFP - XGBoost
+Accuracy: 0.9099
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.91      0.91      0.91       283
+           1       0.91      0.91      0.91       283
+
+    accuracy                           0.91       566
+   macro avg       0.91      0.91      0.91       566
+weighted avg       0.91      0.91      0.91       566
+
+
+📊 SMIFP - Bagging
+Accuracy: 0.8657
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.85      0.89      0.87       283
+           1       0.88      0.84      0.86       283
+
+    accuracy                           0.87       566
+   macro avg       0.87      0.87      0.87       566
+weighted avg       0.87      0.87      0.87       566
+
+🔍 Evaluating Hashed Atom Pair...
+
+📊 Hashed - Random Forest
+Accuracy: 0.8887
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.89      0.89      0.89       283
+           1       0.89      0.89      0.89       283
+
+    accuracy                           0.89       566
+   macro avg       0.89      0.89      0.89       566
+weighted avg       0.89      0.89      0.89       566
+
+
+📊 Hashed - SVM
+Accuracy: 0.8657
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.87      0.86      0.87       283
+           1       0.86      0.87      0.87       283
+
+    accuracy                           0.87       566
+   macro avg       0.87      0.87      0.87       566
+weighted avg       0.87      0.87      0.87       566
+
+/home/chandana/IBD/ifsc/endsem_project/PaDEL-Descriptor/necessary stuffs/my_env/lib/python3.12/site-packages/xgboost/training.py:183: UserWarning: [18:43:48] WARNING: /workspace/src/learner.cc:738: 
+Parameters: { "use_label_encoder" } are not used.
+
+  bst.update(dtrain, iteration=i, fobj=obj)
+
+📊 Hashed - XGBoost
+Accuracy: 0.8922
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.90      0.88      0.89       283
+           1       0.88      0.90      0.89       283
+
+    accuracy                           0.89       566
+   macro avg       0.89      0.89      0.89       566
+weighted avg       0.89      0.89      0.89       566
+
+
+📊 Hashed - Bagging
+Accuracy: 0.8392
+Classification Report:
+               precision    recall  f1-score   support
+
+           0       0.83      0.86      0.84       283
+           1       0.85      0.82      0.84       283
+
+    accuracy                           0.84       566
+   macro avg       0.84      0.84      0.84       566
+weighted avg       0.84      0.84      0.84       566
+
