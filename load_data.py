@@ -1,4 +1,5 @@
 import pandas as pd
+import cnn
 
 # Load SMIFP
 simfp_df = pd.read_csv('/home/chandana/IBD/ifsc/endsem_project/PaDEL-Descriptor/necessary stuffs/smifp_fingerprints.csv')
@@ -14,5 +15,6 @@ X_hashed = hashed_ap_df.drop('Name', axis=1)
 # y_hashed = pd.Series([...])
 
 print("✅ Data loaded successfully.")
+
 # Example: Assign 0 to first half and 1 to second half
 

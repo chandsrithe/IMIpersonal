@@ -53,9 +53,10 @@ def build_and_train_cnn_model(X_train, X_test, y_train, y_test, title_prefix="")
     plt.title(f"{title_prefix} - CNN Confusion Matrix")
     plt.xlabel("Predicted")
     plt.ylabel("Actual")
+    plt.savefig(f"{title_prefix}_cnn_confusion_matrix.png")
     plt.show()
 
-# Run CNN models for SMIFP and Hashed
-build_and_train_cnn_model(X_train_s_scaled, X_test_s_scaled, y_train_s, y_test_s, title_prefix="SMIFP")
-build_and_train_cnn_model(X_train_h_scaled, X_test_h_scaled, y_train_h, y_test_h, title_prefix="Hashed")
+# # Run CNN models for SMIFP and Hashed
+# build_and_train_cnn_model(X_train_s_scaled, X_test_s_scaled, y_train_s, y_test_s, title_prefix="SMIFP")
+# build_and_train_cnn_model(X_train_h_scaled, X_test_h_scaled, y_train_h, y_test_h, title_prefix="Hashed")
 
