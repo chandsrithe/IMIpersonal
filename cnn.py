@@ -42,6 +42,7 @@ def build_and_train_cnn_model(X_train, X_test, y_train, y_test, title_prefix="")
     plt.ylabel("Accuracy")
     plt.legend()
     plt.grid(True)
+    plt.savefig(f"{title_prefix}_cnn_training_curve.png")
     plt.show()
 
     # Predictions & Confusion Matrix

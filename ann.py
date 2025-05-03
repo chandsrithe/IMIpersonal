@@ -36,6 +36,7 @@ def build_and_train_ann_model(X_train, X_test, y_train, y_test, title_prefix="")
     plt.ylabel("Accuracy")
     plt.legend()
     plt.grid(True)
+    plt.savefig(f"{title_prefix}_ann_training_curve.png")
     plt.show()
 
     # Predictions & Confusion Matrix
@@ -47,9 +48,10 @@ def build_and_train_ann_model(X_train, X_test, y_train, y_test, title_prefix="")
     plt.title(f"{title_prefix} - ANN Confusion Matrix")
     plt.xlabel("Predicted")
     plt.ylabel("Actual")
+    plt.savefig(f"{title_prefix}_confusion_matrix.png")
     plt.show()
 
 # Run ANN models for SMIFP and Hashed
-build_and_train_ann_model(X_train_s_scaled, X_test_s_scaled, y_train_s, y_test_s, title_prefix="SMIFP")
-build_and_train_ann_model(X_train_h_scaled, X_test_h_scaled, y_train_h, y_test_h, title_prefix="Hashed")
+# build_and_train_ann_model(X_train_s_scaled, X_test_s_scaled, y_train_s, y_test_s, title_prefix="SMIFP")
+# build_and_train_ann_model(X_train_h_scaled, X_test_h_scaled, y_train_h, y_test_h, title_prefix="Hashed")
 
